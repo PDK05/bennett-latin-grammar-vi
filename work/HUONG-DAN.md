@@ -109,3 +109,6 @@ Văn phong: câu tiếng Việt tự nhiên, rõ ràng như sách giáo khoa; c�
 - Consecutive/Result clause → mệnh đề chỉ Kết quả; Final/Purpose clause → mệnh đề chỉ Mục đích.
 - Tu từ: chiasmus → phép đảo chéo; hyperbaton → phép đảo trật tự từ; tmesis → phép tách từ; hendiadys → phép nhất ý nhị từ; asyndeton → phép lược liên từ; polysyndeton → phép đa liên từ; synchysis → lối sắp xếp đan xen; alliteration → phép điệp âm đầu; anastrophe → phép đảo vị trí giới từ.
 - Thi luật: thesis → phách mạnh (âm tiết nhận ictus); arsis → phần còn lại của bước thơ; bucolic diaeresis → chỗ ngắt đồng quê.
+
+## Thuật ngữ theo Wikipedia tiếng Việt (2026-12-24)
+Có bài trên vi.wikipedia thì dùng tên bài: stem → từ cán (không dùng "gốc"); guttural/velar → âm ngạc mềm; patronymic → phụ danh; metre → nhịp thơ; predicative (Predicate Noun/Adjective/Accusative…) → thuộc ngữ (vị ngữ chỉ dùng cho predicate của câu); onomatopoeia → từ tượng thanh; Italic languages → nhóm ngôn ngữ gốc Ý. Periphrastic → phức hợp ("uyển ngữ" là euphemism). Ngoại lệ do người dùng chốt: tên các cách.
