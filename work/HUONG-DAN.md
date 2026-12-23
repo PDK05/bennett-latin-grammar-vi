@@ -99,3 +99,13 @@ Văn phong: câu tiếng Việt tự nhiên, rõ ràng như sách giáo khoa; c�
 - Objective Genitive → Thuộc cách tân ngữ; Genitive of the Whole → Thuộc cách chỉ Toàn thể; Attributive/Predicate Adjective → Tính từ Thuộc ngữ / Vị ngữ.
 - Chỉ mục tổng quát (GENERAL INDEX → CHỈ MỤC TỔNG QUÁT): dịch đầy đủ đề mục, bỏ viết tắt tiếng Anh ("nom. sing. of 1st decl." → "chủ cách số ít của biến cách thứ nhất", "constr." → "cấu trúc", "w." → "với"); giữ số mục, "f."/"ff." và link. Mục chỉ có Latin + số thì bỏ qua. Tên phép tu từ: tên Việt kèm thuật ngữ gốc trong ngoặc.
 - Apodosis → mệnh đề kết luận (apodosis); Protasis → mệnh đề điều kiện (protasis). KHÔNG dùng "mệnh đề kết quả" (dành cho Result clause).
+
+## Thuật ngữ đã thống nhất (2026-12-24)
+- Defective → khuyết thiếu (không dùng "khiếm khuyết"); Indeclinable → không biến cách.
+- Objective / Subjective Genitive → Thuộc cách Tân ngữ / Thuộc cách Chủ ngữ.
+- Synecdochical acc. → tân cách cục bộ; Cognate acc. → tân cách cùng gốc; middle voice → thể trung gian.
+- Inceptive/Inchoative → khởi phát; Intensive verb → động từ nhấn mạnh; Denominative → động từ phái sinh từ danh từ; Diminutive → từ giảm nhẹ; Patronymic → tên phụ hệ; Conative → mưu toan; contraction → sự rút gọn.
+- Period → chu cú; post-positive → hậu trí; guttural → âm họng; Attributive → định ngữ; Periphrastic → lối chia uyển ngữ.
+- Consecutive/Result clause → mệnh đề chỉ Kết quả; Final/Purpose clause → mệnh đề chỉ Mục đích.
+- Tu từ: chiasmus → phép đảo chéo; hyperbaton → phép đảo trật tự từ; tmesis → phép tách từ; hendiadys → phép nhất ý nhị từ; asyndeton → phép lược liên từ; polysyndeton → phép đa liên từ; synchysis → lối sắp xếp đan xen; alliteration → phép điệp âm đầu; anastrophe → phép đảo vị trí giới từ.
+- Thi luật: thesis → phách mạnh (âm tiết nhận ictus); arsis → phần còn lại của bước thơ; bucolic diaeresis → chỗ ngắt đồng quê.
