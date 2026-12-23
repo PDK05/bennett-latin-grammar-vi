@@ -98,3 +98,4 @@ Văn phong: câu tiếng Việt tự nhiên, rõ ràng như sách giáo khoa; c�
 - Ly cách: Separation → chỉ sự Tách rời; Source → chỉ Nguồn gốc; Agent → chỉ Tác nhân; Comparison → chỉ sự So sánh; Accompaniment → chỉ sự Đi kèm; Degree of Difference → chỉ Mức độ chênh lệch; Quality → chỉ Phẩm chất; Price → chỉ Giá cả; Specification → chỉ Phương diện.
 - Objective Genitive → Thuộc cách tân ngữ; Genitive of the Whole → Thuộc cách chỉ Toàn thể; Attributive/Predicate Adjective → Tính từ Thuộc ngữ / Vị ngữ.
 - Chỉ mục tổng quát (GENERAL INDEX → CHỈ MỤC TỔNG QUÁT): dịch đầy đủ đề mục, bỏ viết tắt tiếng Anh ("nom. sing. of 1st decl." → "chủ cách số ít của biến cách thứ nhất", "constr." → "cấu trúc", "w." → "với"); giữ số mục, "f."/"ff." và link. Mục chỉ có Latin + số thì bỏ qua. Tên phép tu từ: tên Việt kèm thuật ngữ gốc trong ngoặc.
+- Apodosis → mệnh đề kết luận (apodosis); Protasis → mệnh đề điều kiện (protasis). KHÔNG dùng "mệnh đề kết quả" (dành cho Result clause).
