@@ -181,4 +181,81 @@ Object.assign(window.VI,{
 11047: `<img src="bennettimages/247e.png" width="100" height="15" alt="long, short, short, short, long, short" /> ví dụ, <b>esse videātur</b>.`,
 11048: `<img src="bennettimages/247f.png" width="100" height="15" alt="short, long, long, short, long" /> ví dụ, <b>rogātū tuō</b>.`,
 12059: `&mdash;&mdash; = <i>as</i> (như), <a href="#sect341">341</a>, 1, <i>c</i>).`,
+14471: `
+
+=====================================================================
+
+Ngày  |Th. 3, 5, 7,  |Tháng 1, 8,    |  Th. 4, 6,    |
+
+trong |   tháng 10   |   tháng 12    |   tháng 9,    |  Tháng 2
+
+tháng |              |               |   tháng 11    |
+
+------+--------------+---------------+---------------+---------------
+
+   1  |KALEND&#298;S      |KALEND&#298;S       |KALEND&#298;S       |KALEND&#298;S
+
+   2  |VI N&#333;n&#257;s      |IV  N&#333;n&#257;s      |IV N&#333;n&#257;s       |IV N&#333;n&#257;s
+
+   3  |V    "        |III   "        |III  "         |III  "
+
+   4  |IV   "        |Pr&#299;di&#275; N&#333;n&#257;s   |Pr&#299;di&#275; N&#333;n&#257;s   |Pr&#299;di&#275; N&#333;n&#257;s
+
+   5  |III  "        |N&#332;N&#298;S          |N&#332;N&#298;S          |N&#332;N&#298;S
+
+   6  |Pr&#299;di&#275; N&#333;n&#257;s  |VIII &#298;d&#363;s      |VIII &#298;d&#363;s      |VIII &#298;d&#363;s
+
+   7  |N&#332;N&#298;S         |VII   "        |VII   "        |VII   "
+
+   8  |VIII &#298;d&#363;s     |VI    "        |VI    "        |VI    "
+
+   9  |VII   "       |V     "        |V     "        |V     "
+
+  10  |VI    "       |IV    "        |IV    "        |IV    "
+
+  11  |V     "       |III   "        |III   "        |III   "
+
+  12  |IV    "       |Pr. &#298;d&#363;s       |Pr. &#298;d&#363;s       |Pr. &#298;d&#363;s
+
+  13  |III   "       |&#298;DIBUS         |&#298;DIBUS         |&#298;DIBUS
+
+  14  |Pr. &#298;d&#363;s      |XIX    Kalend. |XVIII   Kalend.|XVI    Kalend.
+
+  15  |&#298;DIBUS        |XVIII    "     |XVII      "    |XV        "
+
+  16  |XVII  Kalend. |XVII     "     |XVI       "    |XIV       "
+
+  17  |XVI     "     |XVI      "     |XV        "    |XIII      "
+
+  18  |XV      "     |XV       "     |XIV       "    |XII       "
+
+  19  |XIV     "     |XIV      "     |XIII      "    |XI        "
+
+  20  |XIII    "     |XIII     "     |XII       "    |X         "
+
+  21  |XII     "     |XII      "     |XI        "    |IX        "
+
+  22  |XI      "     |XI       "     |X         "    |VIII      "
+
+  23  |X       "     |X        "     |IX        "    |VII       "
+
+  24  |IX      "     |IX       "     |VIII      "    |VI        "
+
+  25  |VIII    "     |VIII     "     |VII       "    |V (bis VI)"
+
+  26  |VII     "     |VII      "     |VI        "    |IV (V)    "
+
+  27  |VI      "     |VI       "     |V         "    |III (IV)  "
+
+  28  |V       "     |V        "     |IV        "    |Pr.Kal.(III K.)
+
+  29  |IV      "     |IV       "     |III       "    |(Pr&#299;d. Kal.)
+
+  30  |III     "     |III      "     |Pr. Kalend.    |(Dạng trong ngoặc
+
+  31  |Pr. Kalend.   |Pr. Kalend.    |               |dùng cho năm nhuận.)
+
+=====================================================================
+
+`,
 });
