@@ -2285,3 +2285,29 @@ Object.assign(window.VI,{
 
     `,
 });
+// Bản dịch nghĩa các câu thơ ví dụ ở phần nhịp thơ (§366–370)
+Object.assign(window.VI,{
+11294: `<b>err&#257;mus.</b><br /><span style="color:#555">… không biết người, cũng chẳng biết nơi chốn, chúng tôi lang thang.</span>`,
+11303: `<b>arm&#257;tum<sup>que</sup> aur&#333; circumspicit
+
+  &#332;r&#299;&#333;na</b>.<br /><span style="color:#555">và ngắm nhìn quanh chòm sao Orion khoác giáp vàng.</span>`,
+11304: `<b>c&#257;ra deum subol&#275;s, magnum Jovis incr&#275;mentum</b>.<br /><span style="color:#555">hỡi dòng dõi thân yêu của thần linh, mầm non lớn lao của Jupiter.</span>`,
+11307: `<b>arma virumque can&#333; || Tr&#333;jae qu&#299; pr&#299;mus ab
+
+  &#333;r&#301;s</b>.<br /><span style="color:#555">Ta ca ngợi chiến trận và người anh hùng, người đầu tiên từ bờ cõi thành Troia…</span>`,
+11309: `<b>inde tor&#333; || pater Aen&#275;&#257;s || s&#299;c &#333;rsus ab
+
+  alt<sup>&#333;</sup> est.</b><br /><span style="color:#555">rồi từ trên giường cao, người cha Aeneas cất lời như sau:</span>`,
+11311: `<b>&#332; pass&#299; gravi&#333;ra || dabit deus h&#299;s quoque
+
+  f&#299;nem.</b><br /><span style="color:#555">Hỡi những người đã chịu đựng điều nặng nề hơn, thần linh rồi cũng sẽ chấm dứt những nỗi này.</span>`,
+11314: `<b>s&#333;lstitium pecor&#299; d&#275;fendite; || jam venit
+
+  aest&#257;s.</b><br /><span style="color:#555">Hãy che chở đàn gia súc khỏi nắng hạ chí; mùa hè đã đến rồi.</span>`,
+11319: `<b>Vergilium v&#299;d&#299; tantum, neo am&#257;ra Tibull&#333;</b><br /><span style="color:#555">Vergilius tôi chỉ được thấy thoáng qua; còn Tibullus,</span>`,
+11320: `<b>Tempus am&#299;citiae f&#257;ta ded&#275;re meae.</b><br /><span style="color:#555">số mệnh tham lam chẳng cho tôi thời gian để kết bạn.</span>`,
+11323: `<img src="bennettimages/262b.png" width="165" height="15" alt="Thơ ba nhịp iamb." /><br />
+
+<b>Be&#257;tus ille qu&#299; procul neg&#333;ti&#299;s.</b><br /><span style="color:#555">Hạnh phúc thay người sống xa mọi bận rộn.</span>`,
+11305: `3. <b>Chỗ ngắt</b> (<i>caesura</i>).`,
+});
