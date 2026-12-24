@@ -5534,7 +5534,7 @@ Object.assign(window.VI, {
 11315: `THƠ NĂM BƯỚC DACTYL.`,
 11316: `<b><a name="sect369">369</a>.</b> 1. Thơ năm bước dactyl gồm hai phần, mỗi phần chứa hai bước dactyl, theo sau là một âm tiết dài. Bước spondee có thể thay cho bước dactyl ở phần thứ nhất, nhưng không được ở phần thứ hai. Âm tiết dài ở cuối nửa đầu câu thơ luôn kết thúc một từ. Sơ đồ như sau:—`,
 11318: `2. Câu thơ năm bước không bao giờ được dùng riêng lẻ, mà chỉ đi kèm với câu thơ sáu bước. Hai loại này xếp xen kẽ nhau tạo thành cái gọi là Cặp thơ Bi ca (Elegiac Distich). Như sau:—`,
-11321: `VẬN LUẬT IAMB.`,
+11321: `NHỊP THƠ IAMB.`,
 11322: `<b><a name="sect370">370</a>.</b> 1. Câu thơ iamb quan trọng nhất là <b>Thơ ba nhịp iamb</b> (<a href="#sect366">§ 366</a>, 11), còn gọi là <b>Senarius</b>. Đây là câu thơ acatalectic (đủ). Nó gồm sáu bước iamb. Dạng thuần của nó là:—`,
 11324: `Chỗ ngắt thường nằm ở bước thứ ba; ít gặp hơn ở bước thứ tư.`,
 11325: `2. Thay cho bước iamb, một bước Tribrach ( <img src="bennettimages/262c.png" width="38" height="15" alt="Tribrach." /> ) có thể đứng ở bất kỳ bước nào trừ bước cuối. Ở các bước lẻ (thứ nhất, thứ ba và thứ năm) có thể dùng bước Spondee, Dactyl hoặc Anapaest, tuy hai loại sau ít gặp hơn. Đôi khi có bước Proceleusmatic ( <img src="bennettimages/262d.png" width="50" height="15" alt="Proceleusmatic." /> ).`,

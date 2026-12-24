@@ -259,3 +259,2029 @@ tháng |              |               |   tháng 11    |
 
 `,
 });
+// Tên cách trong bảng biến cách + chữ mô tả ảnh (alt)
+Object.assign(window.VI,{
+578: `
+
+      <i>Chủ cách</i>
+
+    `,
+582: `
+
+      <i>Thuộc cách</i>
+
+    `,
+586: `
+
+      <i>Dữ cách</i>
+
+    `,
+590: `
+
+      <i>Tân cách</i>
+
+    `,
+594: `
+
+      <i>Hô cách</i>
+
+    `,
+598: `
+
+      <i>Ly cách</i>
+
+    `,
+603: `
+
+      <i>Chủ cách</i>
+
+    `,
+607: `
+
+      <i>Thuộc cách</i>
+
+    `,
+611: `
+
+      <i>Dữ cách</i>
+
+    `,
+615: `
+
+      <i>Tân cách</i>
+
+    `,
+619: `
+
+      <i>Hô cách</i>
+
+    `,
+623: `
+
+      <i>Ly cách</i>
+
+    `,
+642: `
+
+      <i>Chủ cách</i>
+
+    `,
+646: `
+
+      <i>Thuộc cách</i>
+
+    `,
+650: `
+
+      <i>Dữ cách</i>
+
+    `,
+654: `
+
+      <i>Tân cách</i>
+
+    `,
+658: `
+
+      <i>Hô cách</i>
+
+    `,
+662: `
+
+      <i>Ly cách</i>
+
+    `,
+681: `
+
+      <i>Chủ cách</i>
+
+    `,
+686: `
+
+      <i>Thuộc cách</i>
+
+    `,
+691: `
+
+      <i>Dữ cách</i>
+
+    `,
+696: `
+
+      <i>Tân cách</i>
+
+    `,
+701: `
+
+      <i>Hô cách</i>
+
+    `,
+706: `
+
+      <i>Ly cách</i>
+
+    `,
+712: `
+
+      <i>Chủ cách</i>
+
+    `,
+717: `
+
+      <i>Thuộc cách</i>
+
+    `,
+722: `
+
+      <i>Dữ cách</i>
+
+    `,
+727: `
+
+      <i>Tân cách</i>
+
+    `,
+732: `
+
+      <i>Hô cách</i>
+
+    `,
+737: `
+
+      <i>Ly cách</i>
+
+    `,
+749: `
+
+      <i>Chủ cách</i>
+
+    `,
+754: `
+
+      <i>Thuộc cách</i>
+
+    `,
+759: `
+
+      <i>Dữ cách</i>
+
+    `,
+764: `
+
+      <i>Tân cách</i>
+
+    `,
+769: `
+
+      <i>Hô cách</i>
+
+    `,
+774: `
+
+      <i>Ly cách</i>
+
+    `,
+780: `
+
+      <i>Chủ cách</i>
+
+    `,
+785: `
+
+      <i>Thuộc cách</i>
+
+    `,
+790: `
+
+      <i>Dữ cách</i>
+
+    `,
+795: `
+
+      <i>Tân cách</i>
+
+    `,
+800: `
+
+      <i>Hô cách</i>
+
+    `,
+805: `
+
+      <i>Ly cách</i>
+
+    `,
+821: `
+
+      <i>Chủ cách</i>
+
+    `,
+825: `
+
+      <i>Thuộc cách</i>
+
+    `,
+829: `
+
+      <i>Dữ cách</i>
+
+    `,
+833: `
+
+      <i>Tân cách</i>
+
+    `,
+837: `
+
+      <i>Hô cách</i>
+
+    `,
+841: `
+
+      <i>Ly cách</i>
+
+    `,
+846: `
+
+      <i>Chủ cách</i>
+
+    `,
+850: `
+
+      <i>Thuộc cách</i>
+
+    `,
+854: `
+
+      <i>Dữ cách</i>
+
+    `,
+862: `
+
+      <i>Hô cách</i>
+
+    `,
+866: `
+
+      <i>Ly cách</i>
+
+    `,
+874: `
+
+      <i>Chủ cách</i>
+
+    `,
+877: `
+
+      <i>Thuộc cách</i>
+
+    `,
+883: `
+
+      <i>Chủ cách</i>
+
+    `,
+886: `
+
+      <i>Thuộc cách</i>
+
+    `,
+889: `
+
+      <i>Dữ cách</i>
+
+    `,
+892: `
+
+      <i>Tân cách</i>
+
+    `,
+894: `
+
+      <i>Hô cách</i>
+
+    `,
+897: `
+
+      <i>Ly cách</i>
+
+    `,
+927: `
+
+      <i>Chủ cách</i>
+
+    `,
+931: `
+
+      <i>Thuộc cách</i>
+
+    `,
+935: `
+
+      <i>Dữ cách</i>
+
+    `,
+939: `
+
+      <i>Tân cách</i>
+
+    `,
+943: `
+
+      <i>Hô cách</i>
+
+    `,
+947: `
+
+      <i>Ly cách</i>
+
+    `,
+979: `
+
+      <i>Chủ cách</i>
+
+    `,
+982: `
+
+      <i>Thuộc cách</i>
+
+    `,
+985: `
+
+      <i>Dữ cách</i>
+
+    `,
+988: `
+
+      <i>Tân cách</i>
+
+    `,
+991: `
+
+      <i>Hô cách</i>
+
+    `,
+994: `
+
+      <i>Ly cách</i>
+
+    `,
+999: `
+
+      <i>Chủ cách</i>
+
+    `,
+1002: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1005: `
+
+      <i>Dữ cách</i>
+
+    `,
+1008: `
+
+      <i>Tân cách</i>
+
+    `,
+1011: `
+
+      <i>Hô cách</i>
+
+    `,
+1014: `
+
+      <i>Ly cách</i>
+
+    `,
+1027: `
+
+      <i>Chủ cách</i>
+
+    `,
+1032: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1037: `
+
+      <i>Dữ cách</i>
+
+    `,
+1042: `
+
+      <i>Tân cách</i>
+
+    `,
+1047: `
+
+      <i>Hô cách</i>
+
+    `,
+1052: `
+
+      <i>Ly cách</i>
+
+    `,
+1067: `
+
+      <i>Chủ cách</i>
+
+    `,
+1072: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1077: `
+
+      <i>Dữ cách</i>
+
+    `,
+1082: `
+
+      <i>Tân cách</i>
+
+    `,
+1087: `
+
+      <i>Hô cách</i>
+
+    `,
+1092: `
+
+      <i>Ly cách</i>
+
+    `,
+1104: `
+
+      <i>Chủ cách</i>
+
+    `,
+1108: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1112: `
+
+      <i>Dữ cách</i>
+
+    `,
+1116: `
+
+      <i>Tân cách</i>
+
+    `,
+1120: `
+
+      <i>Hô cách</i>
+
+    `,
+1124: `
+
+      <i>Ly cách</i>
+
+    `,
+1129: `
+
+      <i>Chủ cách</i>
+
+    `,
+1133: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1137: `
+
+      <i>Dữ cách</i>
+
+    `,
+1141: `
+
+      <i>Tân cách</i>
+
+    `,
+1145: `
+
+      <i>Hô cách</i>
+
+    `,
+1149: `
+
+      <i>Ly cách</i>
+
+    `,
+1165: `
+
+      <i>Chủ cách</i>
+
+    `,
+1170: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1175: `
+
+      <i>Dữ cách</i>
+
+    `,
+1180: `
+
+      <i>Tân cách</i>
+
+    `,
+1185: `
+
+      <i>Hô cách</i>
+
+    `,
+1190: `
+
+      <i>Ly cách</i>
+
+    `,
+1202: `
+
+      <i>Chủ cách</i>
+
+    `,
+1206: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1210: `
+
+      <i>Dữ cách</i>
+
+    `,
+1214: `
+
+      <i>Tân cách</i>
+
+    `,
+1218: `
+
+      <i>Hô cách</i>
+
+    `,
+1222: `
+
+      <i>Ly cách</i>
+
+    `,
+1227: `
+
+      <i>Chủ cách</i>
+
+    `,
+1231: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1235: `
+
+      <i>Dữ cách</i>
+
+    `,
+1239: `
+
+      <i>Tân cách</i>
+
+    `,
+1243: `
+
+      <i>Hô cách</i>
+
+    `,
+1247: `
+
+      <i>Ly cách</i>
+
+    `,
+1262: `
+
+      <i>Chủ cách</i>
+
+    `,
+1267: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1272: `
+
+      <i>Dữ cách</i>
+
+    `,
+1277: `
+
+      <i>Tân cách</i>
+
+    `,
+1282: `
+
+      <i>Hô cách</i>
+
+    `,
+1287: `
+
+      <i>Ly cách</i>
+
+    `,
+1293: `
+
+      <i>Chủ cách</i>
+
+    `,
+1298: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1303: `
+
+      <i>Dữ cách</i>
+
+    `,
+1308: `
+
+      <i>Tân cách</i>
+
+    `,
+1313: `
+
+      <i>Hô cách</i>
+
+    `,
+1318: `
+
+      <i>Ly cách</i>
+
+    `,
+1358: `
+
+      <i>Chủ cách</i>
+
+    `,
+1363: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1368: `
+
+      <i>Dữ cách</i>
+
+    `,
+1373: `
+
+      <i>Tân cách</i>
+
+    `,
+1378: `
+
+      <i>Hô cách</i>
+
+    `,
+1383: `
+
+      <i>Ly cách</i>
+
+    `,
+1389: `
+
+      <i>Chủ cách</i>
+
+    `,
+1394: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1399: `
+
+      <i>Dữ cách</i>
+
+    `,
+1404: `
+
+      <i>Tân cách</i>
+
+    `,
+1409: `
+
+      <i>Hô cách</i>
+
+    `,
+1414: `
+
+      <i>Ly cách</i>
+
+    `,
+1428: `
+
+      <i>Chủ cách</i>
+
+    `,
+1432: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1436: `
+
+      <i>Dữ cách</i>
+
+    `,
+1440: `
+
+      <i>Tân cách</i>
+
+    `,
+1444: `
+
+      <i>Hô cách</i>
+
+    `,
+1448: `
+
+      <i>Ly cách</i>
+
+    `,
+1453: `
+
+      <i>Chủ cách</i>
+
+    `,
+1457: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1461: `
+
+      <i>Dữ cách</i>
+
+    `,
+1465: `
+
+      <i>Tân cách</i>
+
+    `,
+1469: `
+
+      <i>Hô cách</i>
+
+    `,
+1473: `
+
+      <i>Ly cách</i>
+
+    `,
+1491: `
+
+      <i>Chủ cách</i>
+
+    `,
+1496: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1501: `
+
+      <i>Dữ cách</i>
+
+    `,
+1506: `
+
+      <i>Tân cách</i>
+
+    `,
+1511: `
+
+      <i>Hô cách</i>
+
+    `,
+1516: `
+
+      <i>Ly cách</i>
+
+    `,
+1522: `
+
+      <i>Chủ cách</i>
+
+    `,
+1526: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1530: `
+
+      <i>Dữ cách</i>
+
+    `,
+1534: `
+
+      <i>Tân cách</i>
+
+    `,
+1538: `
+
+      <i>Hô cách</i>
+
+    `,
+1542: `
+
+      <i>Ly cách</i>
+
+    `,
+1557: `
+
+      <i>Chủ cách</i>
+
+    `,
+1561: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1565: `
+
+      <i>Dữ cách</i>
+
+    `,
+1569: `
+
+      <i>Tân cách</i>
+
+    `,
+1573: `
+
+      <i>Hô cách</i>
+
+    `,
+1577: `
+
+      <i>Ly cách</i>
+
+    `,
+1582: `
+
+      <i>Chủ cách</i>
+
+    `,
+1586: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1590: `
+
+      <i>Dữ cách</i>
+
+    `,
+1594: `
+
+      <i>Tân cách</i>
+
+    `,
+1598: `
+
+      <i>Hô cách</i>
+
+    `,
+1602: `
+
+      <i>Ly cách</i>
+
+    `,
+1665: `
+
+      <i>Chủ cách</i>
+
+    `,
+1667: `
+
+      <i>Tân cách</i>
+
+    `,
+1669: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1671: `
+
+      <i>Hô cách</i>
+
+    `,
+1673: `
+
+      <i>Dữ cách</i>
+
+    `,
+1675: `
+
+      <i>Ly cách</i>
+
+    `,
+1689: `
+
+      <i>Chủ cách</i>
+
+    `,
+1694: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1699: `
+
+      <i>Dữ cách</i>
+
+    `,
+1704: `
+
+      <i>Tân cách</i>
+
+    `,
+1709: `
+
+      <i>Hô cách</i>
+
+    `,
+1714: `
+
+      <i>Ly cách</i>
+
+    `,
+1742: `
+
+      <i>Chủ cách</i>
+
+    `,
+1747: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1752: `
+
+      <i>Dữ cách</i>
+
+    `,
+1757: `
+
+      <i>Tân cách</i>
+
+    `,
+1762: `
+
+      <i>Hô cách</i>
+
+    `,
+1767: `
+
+      <i>Ly cách</i>
+
+    `,
+1897: `
+
+      <i>Chủ cách</i>
+
+    `,
+1901: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1905: `
+
+      <i>Dữ cách</i>
+
+    `,
+1909: `
+
+      <i>Tân cách</i>
+
+    `,
+1913: `
+
+      <i>Hô cách</i>
+
+    `,
+1917: `
+
+      <i>Ly cách</i>
+
+    `,
+1922: `
+
+      <i>Chủ cách</i>
+
+    `,
+1926: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1930: `
+
+      <i>Dữ cách</i>
+
+    `,
+1934: `
+
+      <i>Tân cách</i>
+
+    `,
+1938: `
+
+      <i>Hô cách</i>
+
+    `,
+1942: `
+
+      <i>Ly cách</i>
+
+    `,
+1954: `
+
+      <i>Chủ cách</i>
+
+    `,
+1958: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1962: `
+
+      <i>Dữ cách</i>
+
+    `,
+1966: `
+
+      <i>Tân cách</i>
+
+    `,
+1970: `
+
+      <i>Hô cách</i>
+
+    `,
+1974: `
+
+      <i>Ly cách</i>
+
+    `,
+1979: `
+
+      <i>Chủ cách</i>
+
+    `,
+1983: `
+
+      <i>Thuộc cách</i>
+
+    `,
+1987: `
+
+      <i>Dữ cách</i>
+
+    `,
+1991: `
+
+      <i>Tân cách</i>
+
+    `,
+1995: `
+
+      <i>Hô cách</i>
+
+    `,
+1999: `
+
+      <i>Ly cách</i>
+
+    `,
+2009: `
+
+      <i>Chủ cách</i>
+
+    `,
+2013: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2017: `
+
+      <i>Dữ cách</i>
+
+    `,
+2021: `
+
+      <i>Tân cách</i>
+
+    `,
+2025: `
+
+      <i>Hô cách</i>
+
+    `,
+2029: `
+
+      <i>Ly cách</i>
+
+    `,
+2034: `
+
+      <i>Chủ cách</i>
+
+    `,
+2038: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2042: `
+
+      <i>Dữ cách</i>
+
+    `,
+2046: `
+
+      <i>Tân cách</i>
+
+    `,
+2050: `
+
+      <i>Hô cách</i>
+
+    `,
+2054: `
+
+      <i>Ly cách</i>
+
+    `,
+2081: `
+
+      <i>Chủ cách</i>
+
+    `,
+2088: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2095: `
+
+      <i>Dữ cách</i>
+
+    `,
+2102: `
+
+      <i>Tân cách</i>
+
+    `,
+2109: `
+
+      <i>Hô cách</i>
+
+    `,
+2116: `
+
+      <i>Ly cách</i>
+
+    `,
+2124: `
+
+      <i>Chủ cách</i>
+
+    `,
+2131: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2138: `
+
+      <i>Dữ cách</i>
+
+    `,
+2145: `
+
+      <i>Tân cách</i>
+
+    `,
+2152: `
+
+      <i>Hô cách</i>
+
+    `,
+2159: `
+
+      <i>Ly cách</i>
+
+    `,
+2181: `
+
+      <i>Chủ cách</i>
+
+    `,
+2185: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2189: `
+
+      <i>Dữ cách</i>
+
+    `,
+2193: `
+
+      <i>Tân cách</i>
+
+    `,
+2197: `
+
+      <i>Hô cách</i>
+
+    `,
+2201: `
+
+      <i>Ly cách</i>
+
+    `,
+2206: `
+
+      <i>Chủ cách</i>
+
+    `,
+2210: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2218: `
+
+      <i>Tân cách</i>
+
+    `,
+2222: `
+
+      <i>Hô cách</i>
+
+    `,
+2226: `
+
+      <i>Ly cách</i>
+
+    `,
+2244: `
+
+      <i>Chủ cách</i>
+
+    `,
+2249: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2254: `
+
+      <i>Dữ cách</i>
+
+    `,
+2259: `
+
+      <i>Tân cách</i>
+
+    `,
+2264: `
+
+      <i>Hô cách</i>
+
+    `,
+2269: `
+
+      <i>Ly cách</i>
+
+    `,
+2275: `
+
+      <i>Chủ cách</i>
+
+    `,
+2280: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2285: `
+
+      <i>Dữ cách</i>
+
+    `,
+2290: `
+
+      <i>Tân cách</i>
+
+    `,
+2295: `
+
+      <i>Hô cách</i>
+
+    `,
+2300: `
+
+      <i>Ly cách</i>
+
+    `,
+2317: `
+
+      <i>Chủ cách</i>
+
+    `,
+2322: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2327: `
+
+      <i>Dữ cách</i>
+
+    `,
+2332: `
+
+      <i>Tân cách</i>
+
+    `,
+2337: `
+
+      <i>Hô cách</i>
+
+    `,
+2342: `
+
+      <i>Ly cách</i>
+
+    `,
+2348: `
+
+      <i>Chủ cách</i>
+
+    `,
+2353: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2358: `
+
+      <i>Dữ cách</i>
+
+    `,
+2363: `
+
+      <i>Tân cách</i>
+
+    `,
+2368: `
+
+      <i>Hô cách</i>
+
+    `,
+2373: `
+
+      <i>Ly cách</i>
+
+    `,
+2387: `
+
+      <i>Chủ cách</i>
+
+    `,
+2392: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2397: `
+
+      <i>Dữ cách</i>
+
+    `,
+2402: `
+
+      <i>Tân cách</i>
+
+    `,
+2407: `
+
+      <i>Hô cách</i>
+
+    `,
+2412: `
+
+      <i>Ly cách</i>
+
+    `,
+2418: `
+
+      <i>Chủ cách</i>
+
+    `,
+2423: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2428: `
+
+      <i>Dữ cách</i>
+
+    `,
+2433: `
+
+      <i>Tân cách</i>
+
+    `,
+2438: `
+
+      <i>Hô cách</i>
+
+    `,
+2443: `
+
+      <i>Ly cách</i>
+
+    `,
+2963: `
+
+      <i>Chủ cách</i>
+
+    `,
+2967: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2971: `
+
+      <i>Dữ cách</i>
+
+    `,
+2975: `
+
+      <i>Tân cách</i>
+
+    `,
+2979: `
+
+      <i>Ly cách</i>
+
+    `,
+2985: `
+
+      <i>Chủ cách</i>
+
+    `,
+2988: `
+
+      <i>Thuộc cách</i>
+
+    `,
+2991: `
+
+      <i>Dữ cách</i>
+
+    `,
+2994: `
+
+      <i>Tân cách</i>
+
+    `,
+2997: `
+
+      <i>Ly cách</i>
+
+    `,
+3002: `
+
+      <i>Chủ cách</i>
+
+    `,
+3004: `
+
+      <i>Tân cách</i>
+
+    `,
+3006: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3008: `
+
+      <i>Hô cách</i>
+
+    `,
+3010: `
+
+      <i>Dữ cách</i>
+
+    `,
+3012: `
+
+      <i>Ly cách</i>
+
+    `,
+3067: `
+
+      <i>Chủ cách</i>
+
+    `,
+3071: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3075: `
+
+      <i>Dữ cách</i>
+
+    `,
+3078: `
+
+      <i>Tân cách</i>
+
+    `,
+3081: `
+
+      <i>Hô cách</i>
+
+    `,
+3084: `
+
+      <i>Ly cách</i>
+
+    `,
+3089: `
+
+      <i>Chủ cách</i>
+
+    `,
+3092: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3095: `
+
+      <i>Dữ cách</i>
+
+    `,
+3098: `
+
+      <i>Tân cách</i>
+
+    `,
+3101: `
+
+      <i>Hô cách</i>
+
+    `,
+3104: `
+
+      <i>Ly cách</i>
+
+    `,
+3119: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3123: `
+
+      <i>Dữ cách</i>
+
+    `,
+3127: `
+
+      <i>Tân cách</i>
+
+    `,
+3131: `
+
+      <i>Hô cách</i>
+
+    `,
+3135: `
+
+      <i>Ly cách</i>
+
+    `,
+3173: `
+
+      <i>Chủ cách</i>
+
+    `,
+3180: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3187: `
+
+      <i>Dữ cách</i>
+
+    `,
+3194: `
+
+      <i>Tân cách</i>
+
+    `,
+3201: `
+
+      <i>Ly cách</i>
+
+    `,
+3219: `
+
+      <i>Chủ cách</i>
+
+    `,
+3226: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3233: `
+
+      <i>Dữ cách</i>
+
+    `,
+3240: `
+
+      <i>Tân cách</i>
+
+    `,
+3247: `
+
+      <i>Ly cách</i>
+
+    `,
+3266: `
+
+      <i>Nom</i>.
+
+    `,
+3273: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3280: `
+
+      <i>Dữ cách</i>
+
+    `,
+3287: `
+
+      <i>Tân cách</i>
+
+    `,
+3294: `
+
+      <i>Ly cách</i>
+
+    `,
+3312: `
+
+      <i>Nom</i>.
+
+    `,
+3319: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3326: `
+
+      <i>Dữ cách</i>
+
+    `,
+3333: `
+
+      <i>Tân cách</i>
+
+    `,
+3340: `
+
+      <i>Ly cách</i>
+
+    `,
+3360: `
+
+      <i>Chủ cách</i>
+
+    `,
+3367: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3374: `
+
+      <i>Dữ cách</i>
+
+    `,
+3381: `
+
+      <i>Tân cách</i>
+
+    `,
+3388: `
+
+      <i>Ly cách</i>
+
+    `,
+3407: `
+
+      <i>Chủ cách</i>
+
+    `,
+3414: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3421: `
+
+      <i>Dữ cách</i>
+
+    `,
+3428: `
+
+      <i>Tân cách</i>
+
+    `,
+3435: `
+
+      <i>Ly cách</i>
+
+    `,
+3451: `
+
+      <i>Chủ cách</i>
+
+    `,
+3455: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3459: `
+
+      <i>Dữ cách</i>
+
+    `,
+3463: `
+
+      <i>Tân cách</i>
+
+    `,
+3466: `
+
+      <i>Ly cách</i>
+
+    `,
+3567: `
+
+      <i>Chủ cách</i>
+
+    `,
+3571: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3869: `
+
+      <i>Thuộc cách</i>
+
+    `,
+3871: `
+
+      <i>Dữ cách</i>
+
+    `,
+3873: `
+
+      <i>Tân cách</i>
+
+    `,
+3875: `
+
+      <i>Tân cách</i>
+
+    `,
+3877: `
+
+      <i>Ly cách</i>
+
+    `,
+3879: `
+
+      <i>Ly cách</i>
+
+    `,
+4155: `
+
+      <i>Thuộc cách</i>
+
+    `,
+4157: `
+
+      <i>Dữ cách</i>
+
+    `,
+4159: `
+
+      <i>Tân cách</i>
+
+    `,
+4161: `
+
+      <i>Tân cách</i>
+
+    `,
+4163: `
+
+      <i>Ly cách</i>
+
+    `,
+4165: `
+
+      <i>Ly cách</i>
+
+    `,
+4438: `
+
+      <i>Tân cách</i>
+
+    `,
+4441: `
+
+      <i>Ly cách</i>
+
+    `,
+4717: `
+
+      <i>Thuộc cách</i>
+
+    `,
+4719: `
+
+      <i>Dữ cách</i>
+
+    `,
+4721: `
+
+      <i>Tân cách</i>
+
+    `,
+4723: `
+
+      <i>Tân cách</i>
+
+    `,
+4725: `
+
+      <i>Ly cách</i>
+
+    `,
+4727: `
+
+      <i>Ly cách</i>
+
+    `,
+4936: `
+
+      <i>Thuộc cách</i>
+
+    `,
+4938: `
+
+      <i>Dữ cách</i>
+
+    `,
+4940: `
+
+      <i>Tân cách</i>
+
+    `,
+4942: `
+
+      <i>Tân cách</i>
+
+    `,
+4944: `
+
+      <i>Ly cách</i>
+
+    `,
+4946: `
+
+      <i>Ly cách</i>
+
+    `,
+7684: `
+
+      <i>Thuộc cách</i>
+
+    `,
+7686: `
+
+      <i>Dữ cách</i>
+
+    `,
+7688: `
+
+      <i>Tân cách</i>
+
+    `,
+7690: `
+
+      <i>Tân cách</i>
+
+    `,
+7692: `
+
+      <i>Ly cách</i>
+
+    `,
+7694: `
+
+      <i>Ly cách</i>
+
+    `,
+11042: `<img src="bennettimages/247a.png" width="100" height="15" alt="dài, ngắn, ngắn, dài, dài hoặc ngắn" /> ví dụ, <b>esse vidētur</b> (kết câu thơ sáu bước).`,
+11043: `<img src="bennettimages/247b.png" width="100" height="15" alt="dài, ngắn, ngắn, dài hoặc ngắn" /> ví dụ, <b>esse potest</b> (kết câu thơ năm bước).`,
+11045: `<img src="bennettimages/247c.png" width="100" height="15" alt="dài, ngắn, dài" /> ví dụ, <b>auxerant</b>.`,
+11046: `<img src="bennettimages/247d.png" width="100" height="15" alt="dài, ngắn, dài, ngắn" /> ví dụ, <b>comprobāvit</b>.`,
+11047: `<img src="bennettimages/247e.png" width="100" height="15" alt="dài, ngắn, ngắn, ngắn, dài, ngắn" /> ví dụ, <b>esse videātur</b>.`,
+11048: `<img src="bennettimages/247f.png" width="100" height="15" alt="ngắn, dài, dài, ngắn, dài" /> ví dụ, <b>rogātū tuō</b>.`,
+11262: `<b><a name="sect366">366</a>.</b> 1. Đơn vị nhịp thơ trong phép làm thơ là một âm tiết ngắn, gọi theo thuật ngữ là một mora ( <img src="bennettimages/259a.png" width="10" height="15" alt="mora" /> ). Một âm tiết dài ( <img src="bennettimages/259b.png" width="11" height="15" alt="âm tiết dài" /> ) được coi là tương đương với hai mora.`,
+11266: `<img src="bennettimages/259c.png" width="30" height="15" alt="Bước trochee." /> Bước trochee.`,
+11267: `<img src="bennettimages/259e.png" width="40" height="15" alt="Bước dactyl." /> Bước dactyl.`,
+11268: `<img src="bennettimages/259d.png" width="30" height="15" alt="Bước iamb." /> Bước iamb.`,
+11269: `<img src="bennettimages/259f.png" width="40" height="15" alt="Bước anapaest." /> Bước anapaest.`,
+11300: `<b><a name="sect368">368</a>.</b> 1. Thơ sáu bước dactyl, hay Câu thơ Anh hùng ca, về lý thuyết gồm sáu bước dactyl. Nhưng ở mọi bước trừ bước thứ năm, một bước spondee ( <img src="bennettimages/261a.png" width="25" height="15" alt="Bước spondee." /> ) có thể thay cho bước dactyl. Bước thứ sáu có thể là spondee hoặc trochee, vì âm tiết cuối của câu thơ có thể dài hoặc ngắn (<b>syllaba anceps</b>). Sơ đồ sau biểu diễn cấu trúc câu thơ:—`,
+11301: `<img src="bennettimages/261b.png" width="220" height="15" alt="Thơ sáu bước dactyl." />`,
+11317: `<img src="bennettimages/262a.png" width="165" height="15" alt="Thơ năm bước dactyl." />`,
+11323: `<img src="bennettimages/262b.png" width="165" height="15" alt="Thơ ba nhịp iamb." /><br />
+
+<b>Be&#257;tus ille qu&#299; procul neg&#333;ti&#299;s.</b>`,
+11325: `2. Thay cho bước iamb, một bước Tribrach ( <img src="bennettimages/262c.png" width="38" height="15" alt="Bước tribrach." /> ) có thể đứng ở bất kỳ bước nào trừ bước cuối. Ở các bước lẻ (thứ nhất, thứ ba và thứ năm) có thể dùng bước Spondee, Dactyl hoặc Anapaest, tuy hai loại sau ít gặp hơn. Đôi khi có bước Proceleusmatic ( <img src="bennettimages/262d.png" width="50" height="15" alt="Bước proceleusmatic." /> ).`,
+3862: `
+
+      (Thuộc cách am<b>antis</b>.)
+
+    `,
+4148: `
+
+      (Thuộc cách mon<b>entis</b>.)
+
+    `,
+4429: `
+
+      (Thuộc cách reg<b>entis</b>.)
+
+    `,
+4710: `
+
+      (Thuộc cách aud<b>ientis</b>.)
+
+    `,
+8019: `
+
+      (<i>Thuộc cách</i> euntis.)
+
+    `,
+});

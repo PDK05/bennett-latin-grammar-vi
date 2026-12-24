@@ -18,7 +18,7 @@
 - Giữ nguyên MỌI thẻ HTML và thuộc tính: `<b>`, `<i>`, `<a name="sect23">`, `<a href="#Nt_12">`, `<sup>`, `<br />`, `<font class="sc">`, `&nbsp;`… Không thêm, không bớt anchor.
 - Giữ nguyên mọi từ, câu, dạng từ tiếng Latin (thường in **đậm**), kể cả dấu trường độ ā ē ī ō ū ă ĕ ĭ ŏ ŭ và dấu trọng âm ´.
 - Giữ nguyên trích dẫn nguồn (vd. `Caes. B.G. 1.2.3`, `Cic. Cat. 1.1`, `Liv.`), số mục §, ký hiệu.
-- Viết tắt cách trong bảng biến cách giữ nguyên: Nom., Gen., Dat., Acc., Voc., Abl., Loc.; cũng như Sing./Plur. trong tiêu đề cột → dịch thành "Số ít"/"Số nhiều".
+- Viết tắt cách trong bảng biến cách dịch thành tên đầy đủ (12/2026): Nom. → Chủ cách, Gen. → Thuộc cách, Dat. → Dữ cách, Acc. → Tân cách, Voc. → Hô cách, Abl. → Ly cách, Loc. → Phương vị cách; cũng như Sing./Plur. trong tiêu đề cột → dịch thành "Số ít"/"Số nhiều".
 
 ## Quy tắc dịch
 - Dịch phần giải thích tiếng Anh sang tiếng Việt chuẩn mực, rõ ràng, văn phong sách giáo khoa.
@@ -83,7 +83,7 @@ Văn phong: câu tiếng Việt tự nhiên, rõ ràng như sách giáo khoa; c�
 - Periphrastic Conjugation → Lối chia uyển ngữ (periphrastic); penult → âm tiết áp chót; antepenult → âm tiết thứ ba từ cuối.
 - PART → P<font class="sc">HẦN</font>; CHAPTER → C<font class="sc">HƯƠNG</font>.
 - Tiêu đề bảng viết hoa nhỏ: M<font class="sc">ASCULINE</font> → G<font class="sc">IỐNG ĐỰC</font> (tương tự GIỐNG CÁI, GIỐNG TRUNG); SINGULAR./PLURAL. → SỐ ÍT./SỐ NHIỀU.
-- Trong câu văn: "Nom. Sing." → "Chủ cách số ít". Ô bảng chỉ có Nom./Gen./… thì bỏ qua.
+- Trong câu văn: "Nom. Sing." → "Chủ cách số ít". Ô bảng chỉ có Nom./Gen./… cũng dịch thành tên cách đầy đủ.
 - Heteroclites → Danh từ hỗn cách; Heterogeneous → Danh từ dị giống; Defective → khuyết thiếu.
 - Cardinals/Ordinals/Distributives/Numeral Adverbs → Số đếm/Số thứ tự/Số phân phối/Trạng từ chỉ số.
 - Lỗi gõ trong bản gốc: giữ nguyên, không sửa.
